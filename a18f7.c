@@ -27,6 +27,7 @@ for (i = 0; str[i] != '/' && str[i] != '\0'; i++)
     printf("coef: %d\n",weight);
     printf("mark: %d\n",grade);
     printf("final mark: %.2f\n",finalgrade);
+    return 0;
 }
 
 int finder(const char *str, int i) {
